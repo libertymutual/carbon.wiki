@@ -1,1 +1,1 @@
-### Installing Carbon
+## Installing Carbon
