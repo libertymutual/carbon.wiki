@@ -1,5 +1,5 @@
-# What is Carbon?
+## What is Carbon?
 Carbon is...
 
-# Why did we build Carbon?
+## Why did we build Carbon?
 We built Carbon because...
